@@ -49,6 +49,7 @@
           <consoleOutput>true</consoleOutput>
           <excludes>
             <exclude>**/*.log</exclude>
+            <exclude>README.md</exclude>
           </excludes>
         </configuration>
       </plugin>
